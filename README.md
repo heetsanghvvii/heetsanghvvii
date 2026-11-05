@@ -72,6 +72,21 @@ A WhatsApp-first AI assistant for everyday admin in India (English, Hindi, Hingl
 ### 6. Vector AI · [repo](https://github.com/heetsanghvvii/vector-ai)
 Turned open-ended AI services into **fixed-scope, fixed-price products** with separate India and international pricing, so buyers know what they get before they talk to anyone.
 
+### 7. CareLoop · [repo](https://github.com/heetsanghvvii/careloop)
+- **Problem:** Dietitians, trainers and physiotherapists hand out plans on chat apps, then can't see who is following them until the client has already dropped off.
+- **Decision:** One core loop (create program, assign daily actions, track completion, review, follow up) with an automatic at-risk flag for adherence under 60% or 3+ days inactive.
+- **Trade-off:** Missing data is never treated as failure. Skips are logged as normal lifestyle variance, so the tool stays supportive instead of guilt-driven.
+- **Business model:** Seat-capped plans (Starter ₹499, Growth ₹1,499, Scale ₹2,999 per month) with limits enforced in the product. Includes a marketing site, sandbox demo, WhatsApp bot engine and pitch decks.
+
+### 8. OUTRUN · [repo](https://github.com/heetsanghvvii/Claude-Code-Experiments) · [live](https://manhunt-rho.vercel.app)
+- **Problem:** Real-world tag and manhunt games are fun but run on trust, with no fair referee and real safety risks outdoors.
+- **Decision:** A server-authoritative game where the clock, teams, tag confirmation and winner live in the database, and the app only calls trusted functions. Cheating from the client is not possible.
+- **Trade-off:** Wrote the rules twice (TypeScript engine and database) and added parity tests, to get a testable engine without giving up server authority.
+- **Safety by design:** Host-drawn arenas capped at 5 km, a daylight-scouting checklist for hosts, and short rules shown to every player.
+
+### 9. Understudy *(private, in progress)*
+An AI-assisted LinkedIn ghostwriting and research service, built as an agent pipeline.
+
 ## How I work
 
 1. **Fall in love with the problem.** Talk to users before writing a spec.
