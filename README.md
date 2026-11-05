@@ -87,6 +87,11 @@ Turned open-ended AI services into **fixed-scope, fixed-price products** with se
 ### 9. Understudy *(private, in progress)*
 An AI-assisted LinkedIn ghostwriting and research service, built as an agent pipeline.
 
+### 10. Forge: 100-Day Bollywood Body *(private, in progress)*
+A personal fitness companion for a 100-day transformation: workouts, meals, water, sleep, weigh-ins and measurements, with optional cloud sync and a coach view. Key product calls: **signing in never writes data**, a failed or denied cloud read is never treated as "empty", and real local entries are never overwritten without an explicit choice. Backed by 280 unit tests and 83 security-rule tests.
+
+### 11. Partha AI *(private)* · [live](https://partha-ai-prime.vercel.app)
+Landing site for a Mumbai AI services agency concept: content, research, automation and strategy with 24 to 48 hour delivery, and a Starter, Retainer and International pricing ladder.
 ## How I work
 
 1. **Fall in love with the problem.** Talk to users before writing a spec.
