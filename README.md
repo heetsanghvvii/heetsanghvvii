@@ -64,7 +64,10 @@ Each one follows the same path: **problem → insight → decision → trade-off
 - **Trade-off:** Kept the secrets (who did it, the codes) on the server only, which added build effort but makes cheating impossible.
 
 ### 4. One More Round *(private, pre-launch)*
-A marketplace where hosts publish game nights and strangers request a seat. Written as a **business case, BRD and FRD before any code**, then built against that spec.
+- **Problem:** Board game and Mafia nights exist in Mumbai, but strangers can't find a trustworthy one, and hosts can't screen who turns up.
+- **Decision:** A marketplace where hosts publish a game night, strangers request a seat and the host approves. The host's contact number is released only after they accept a guest.
+- **Process:** Wrote the **business case, BRD and FRD before any code**, then built against that spec in a fixed build order (schema and row-level security, auth, browse, create listing, requests, host review, results and leaderboards, admin).
+- **Trade-off:** Email OTP only in v1 to avoid paid SMS, and a free-tier stack (Next.js, Supabase, Vercel) with no paid services until it earns.
 
 ### 5. Sahayak *(private, in progress)*
 A WhatsApp-first AI assistant for everyday admin in India (English, Hindi, Hinglish). Key product call: **the agent asks for approval before it pays, books or messages anyone**, because trust is the adoption blocker.
@@ -82,10 +85,13 @@ Turned open-ended AI services into **fixed-scope, fixed-price products** with se
 - **Problem:** Real-world tag and manhunt games are fun but run on trust, with no fair referee and real safety risks outdoors.
 - **Decision:** A server-authoritative game where the clock, teams, tag confirmation and winner live in the database, and the app only calls trusted functions. Cheating from the client is not possible.
 - **Trade-off:** Wrote the rules twice (TypeScript engine and database) and added parity tests, to get a testable engine without giving up server authority.
+- **Status:** Mobile app (Expo) and web app in a monorepo, with a shared rules engine, database migrations and tests.
 - **Safety by design:** Host-drawn arenas capped at 5 km, a daylight-scouting checklist for hosts, and short rules shown to every player.
 
 ### 9. Understudy *(private, in progress)*
-An AI-assisted LinkedIn ghostwriting and research service, built as an agent pipeline.
+- **Problem:** Senior executives know LinkedIn matters but have no time to research, write and polish posts that sound like them.
+- **Decision:** An AI-led research and ghostwriting service where **the client always decides what gets published**. A 10-agent pipeline researches signals, debates angles, drafts in the client's voice, and a blind critic scores each post.
+- **Trade-off:** The compliance gate is **code, not a model**: hard-coded blocklist and rules that block a post outright, because a model can't be trusted to police itself. The orchestrator also has hard step caps so a run stops and flags instead of looping.
 
 ### 10. Forge: 100-Day Bollywood Body *(private, in progress)*
 A personal fitness companion for a 100-day transformation: workouts, meals, water, sleep, weigh-ins and measurements, with optional cloud sync and a coach view. Key product calls: **signing in never writes data**, a failed or denied cloud read is never treated as "empty", and real local entries are never overwritten without an explicit choice. Backed by 280 unit tests and 83 security-rule tests.
