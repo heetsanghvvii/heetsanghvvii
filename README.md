@@ -33,14 +33,22 @@ On GitHub you'll find products I take from idea to launch myself, with the probl
 |---|---|---|
 | **AI products** | Built 5 agentic AI bots as an intelligence layer for early-funnel decisions at Aditya Birla Capital Digital | **+22%** conversion on the landing page |
 | **Platform thinking** | Wrote the SOP to roll the AI layer out across 26 products | One playbook for mid-funnel decisions across the portfolio |
-| **Experiments & validation** | Piloted an AI camera tool that measures wall area: 13 runs across 7 surfaces, checked against laser readings | A go / no-go based on accuracy data, not a demo |
-| **Build vs buy, unit cost** | Evaluated a mapping API 3x to 40x cheaper than Google Maps on 200 real customer leads | **97%** pincode accuracy confirmed before switching |
+| **Experiments & validation** | Piloted an AI camera tool that measures walls: 13 runs across 7 surfaces, checked against a laser meter | A go / no-go based on accuracy data, not a demo |
+| **Build vs buy, unit cost** | Evaluated a mapping API 3x to 40x cheaper than Google Maps on 100 pin-drop leads | **97%** pincode accuracy confirmed before switching |
 | **Support & reliability** | Leading a root-cause program across 5 issue categories raised by 1,500+ surveyors | Fewer app support tickets (in progress) |
 | **Release & adoption** | Built a 4-part training kit for every release: WhatsApp brief, one-pagers, user guide | Every release ships with adoption material for the field |
 | **Internal product & adoption** | Rolled out an internal CRM at UltraTech; moved retailers onto SAP direct billing | **1,000+** retailers onboarded, **60%** of revenue |
 | **User discovery** | Interviewed 8+ dermatologists, 30+ store owners and 20+ consumers for Cetaphil | Fed into Cetaphil's go-to-market plan |
 | **Growth & metrics** | Revamped key features of Cetaphil India's website; set "Average Views" as a north-star metric for Vaseline (HUL) | **+28%** digital footfall |
 | **0 → 1** | Founded Re.flecx (fashion) and co-founded Feed-A-Cow (NGO) | 40% gross margin; **₹35 lakh+** raised, 170+ volunteers |
+
+## How I judge a product
+
+| Lens | The question I ask | Example from my own work |
+|---|---|---|
+| **Business** | Who pays, and does one more user make or lose money? | On Mumbai Broker Map, a ₹149 unlock covers the buyer's own search but not the free users' searches, so the next test is broker-side revenue |
+| **Product** | What is the one job, and what gets cut? | CareLoop does one loop: assign, track, flag who is slipping, follow up |
+| **AI** | Does AI beat a simple rule here, and who checks it? | CareLoop's at-risk flag is a visible rule on purpose. AI's place is drafting the follow-up, which a person edits and sends |
 
 ## Product case studies
 
@@ -56,7 +64,7 @@ Each one follows the same path: **problem → insight → decision → trade-off
 - **Insight:** People search by *place* (a building, an area, their office), not by broker name.
 - **Decision:** Three entry points (building, area, commute) over one map of 1,500+ brokers in 52 areas, with one-tap Call, WhatsApp and a MahaRERA check.
 - **Trade-off:** Cut house listings and broker onboarding from v1 to ship fast and stay neutral.
-- **Business model:** Top 3 commute results free, full map ₹149 for 7 days, priced just above the ~₹132 Google cost of an uncached search. Hard spend caps fall back to a free map.
+- **Business model:** Top 3 commute results free, full map ₹149 for 7 days, against a ~₹132 worst-case Google cost per search. Hard spend caps stop a runaway bill. Buyer unlocks alone won't carry it, so a clearly labelled featured slot for brokers is the next test.
 
 ### 3. CareLoop · [repo](https://github.com/heetsanghvvii/careloop) · [live demo](https://heetsanghvvii.github.io/careloop/)
 - **Problem:** Dietitians, trainers and physiotherapists hand out plans on chat apps, then can't see who is following them until the client has already dropped off.
