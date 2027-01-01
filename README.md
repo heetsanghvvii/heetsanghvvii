@@ -66,14 +66,21 @@ Each one follows the same path: **problem → insight → decision → trade-off
 - **Trade-off:** Cut house listings and broker onboarding from v1 to ship fast and stay neutral.
 - **Business model:** Top 3 commute results free, full map ₹149 for 7 days, against a ~₹132 worst-case Google cost per search. Daily spend caps stop a runaway bill. Buyer unlocks alone won't carry it, so a clearly labelled featured slot for brokers is the next test.
 
-### 3. CareLoop · [repo](https://github.com/heetsanghvvii/careloop) · [live demo](https://heetsanghvvii.github.io/careloop/)
+### 3. CareLoop · [PRD](https://github.com/heetsanghvvii/careloop/blob/main/docs/PRD.md) · [repo](https://github.com/heetsanghvvii/careloop) · [live demo](https://heetsanghvvii.github.io/careloop/)
 - **Problem:** Dietitians, trainers and physiotherapists hand out plans on chat apps, then can't see who is following them until the client has already dropped off.
 - **Decision:** One core loop (create program, assign daily actions, track completion, review, follow up) with an automatic at-risk flag for adherence under 60% or 3+ days inactive.
 - **Trade-off:** Missing data is never treated as failure. Skips are logged as normal lifestyle variance, so the tool stays supportive instead of guilt-driven.
 - **Business model:** Seat-capped plans (Starter ₹499, Growth ₹1,499, Scale ₹2,999 per month) with limits enforced in the product. Prices are hypotheses still to be tested.
 - **Status:** Working prototype with a sandbox demo. The WhatsApp flow is simulated, not yet connected to live WhatsApp.
 
-### 4. The Anand Medical College Murder · [PRD](https://github.com/heetsanghvvii/anand-medical-college-murder-mystery/blob/main/docs/PRD.md) · [repo](https://github.com/heetsanghvvii/anand-medical-college-murder-mystery)
+### 4. Looply · [PRD](https://github.com/heetsanghvvii/looply/blob/main/docs/PRD.md) · [repo](https://github.com/heetsanghvvii/looply) · [live demo](https://heetsanghvvii.github.io/looply/)
+- **Problem:** Paper stamp cards get lost, and the cafe owner never learns who came back.
+- **Insight:** Most Indian phones are Android, so a web card with no app comes first and Apple Wallet is a bonus.
+- **Trade-off:** No points, tiers or payments in v1. The one number on the owner's screen that matters is who came back within 30 days.
+- **Business model:** Assumed ₹799 a month per outlet. About 5 extra visits a month would cover it, before the cost of free rewards.
+- **Status:** Working prototype with made-up businesses. No real users yet.
+
+### 5. The Anand Medical College Murder · [PRD](https://github.com/heetsanghvvii/anand-medical-college-murder-mystery/blob/main/docs/PRD.md) · [repo](https://github.com/heetsanghvvii/anand-medical-college-murder-mystery)
 - **Problem:** Paper murder-mystery kits break when the group size changes and are easy to spoil.
 - **Decision:** A live web game for 12 to 20 players, where optional roles only add supporting clues, unlocked round by round.
 - **Trade-off:** Each player's secrets are served only to them, at the right round. That took more build effort than a static site.
