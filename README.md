@@ -11,7 +11,7 @@ I own **Site Assist**, the survey and measurement app used by **1,500+ surveyors
 
 I came into product through the **Aditya Birla Group Leadership Program** (UltraTech, Hindalco, Birla Opus) after brand and growth roles at **Galderma**. **MBA, BITS School of Management.** Published author of *Leveraging AI in MBA*.
 
-On GitHub you'll find products I take from idea to launch myself: each one has the **PRD**, the scope calls and the trade-offs, not just the code.
+On GitHub you'll find products I take from idea to launch myself, with the problem, the scope calls and the trade-offs, not just the code. Short on time? Start with the **[Mumbai Broker Map PRD](https://github.com/heetsanghvvii/mumbai-broker-map/blob/main/docs/PRD.md)**.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/heet-sanghvi-366331222/)
 [![Read a PRD](https://img.shields.io/badge/Read%20a%20PRD-Mumbai%20Broker%20Map-6d28d9)](https://github.com/heetsanghvvii/mumbai-broker-map/blob/main/docs/PRD.md)
@@ -58,46 +58,29 @@ Each one follows the same path: **problem → insight → decision → trade-off
 - **Trade-off:** Cut house listings and broker onboarding from v1 to ship fast and stay neutral.
 - **Business model:** Top 3 commute results free, full map ₹149 for 7 days, priced just above the ~₹132 Google cost of an uncached search. Hard spend caps fall back to a free map.
 
-### 3. The Anand Medical College Murder · [PRD](https://github.com/heetsanghvvii/anand-medical-college-murder-mystery/blob/main/docs/PRD.md) · [repo](https://github.com/heetsanghvvii/anand-medical-college-murder-mystery)
+### 3. CareLoop · [repo](https://github.com/heetsanghvvii/careloop) · [live demo](https://heetsanghvvii.github.io/careloop/)
+- **Problem:** Dietitians, trainers and physiotherapists hand out plans on chat apps, then can't see who is following them until the client has already dropped off.
+- **Decision:** One core loop (create program, assign daily actions, track completion, review, follow up) with an automatic at-risk flag for adherence under 60% or 3+ days inactive.
+- **Trade-off:** Missing data is never treated as failure. Skips are logged as normal lifestyle variance, so the tool stays supportive instead of guilt-driven.
+- **Business model:** Seat-capped plans (Starter ₹499, Growth ₹1,499, Scale ₹2,999 per month) with limits enforced in the product. Prices are hypotheses still to be tested.
+- **Status:** Working prototype with a sandbox demo. The WhatsApp flow is simulated, not yet connected to live WhatsApp.
+
+### 4. The Anand Medical College Murder · [PRD](https://github.com/heetsanghvvii/anand-medical-college-murder-mystery/blob/main/docs/PRD.md) · [repo](https://github.com/heetsanghvvii/anand-medical-college-murder-mystery)
 - **Problem:** Paper murder-mystery kits break when the group size changes and are easy to spoil.
 - **Decision:** A live web game that scales from 10 to 20 players without breaking the solution, with clues unlocked round by round.
 - **Trade-off:** Kept the secrets (who did it, the codes) on the server only, which added build effort but makes cheating impossible.
 
-### 4. One More Round *(private, pre-launch)*
-- **Problem:** Board game and Mafia nights exist in Mumbai, but strangers can't find a trustworthy one, and hosts can't screen who turns up.
-- **Decision:** A marketplace where hosts publish a game night, strangers request a seat and the host approves. The host's contact number is released only after they accept a guest.
-- **Process:** Wrote the **business case, BRD and FRD before any code**, then built against that spec in a fixed build order (schema and row-level security, auth, browse, create listing, requests, host review, results and leaderboards, admin).
-- **Trade-off:** Email OTP only in v1 to avoid paid SMS, and a free-tier stack (Next.js, Supabase, Vercel) with no paid services until it earns.
+### More products
 
-### 5. Sahayak *(private, in progress)*
-A WhatsApp-first AI assistant for everyday admin in India (English, Hindi, Hinglish). Key product call: **the agent asks for approval before it pays, books or messages anyone**, because trust is the adoption blocker.
+| Product | What it is | The key product call |
+|---|---|---|
+| **OUTRUN** · [live](https://manhunt-rho.vercel.app) | Real-world tag and manhunt game for mobile and web | The server is the referee: clock, tags and winner can't be faked from a phone |
+| **One More Round** *(private code)* | Marketplace where hosts publish game nights and strangers request a seat | Host approves every guest, and contact details unlock only after that |
+| **Sahayak** *(private code)* | WhatsApp-first AI assistant for everyday admin in India | The agent asks before it pays, books or messages anyone |
+| **Understudy** *(private code)* | AI-led LinkedIn ghostwriting for senior executives | The client always decides what gets published; compliance rules are code, not a model |
 
-### 6. Vector AI · [repo](https://github.com/heetsanghvvii/vector-ai)
-Turned open-ended AI services into **fixed-scope, fixed-price products** with separate India and international pricing, so buyers know what they get before they talk to anyone.
+*Private code: happy to walk through any of these on a call.*
 
-### 7. CareLoop · [repo](https://github.com/heetsanghvvii/careloop)
-- **Problem:** Dietitians, trainers and physiotherapists hand out plans on chat apps, then can't see who is following them until the client has already dropped off.
-- **Decision:** One core loop (create program, assign daily actions, track completion, review, follow up) with an automatic at-risk flag for adherence under 60% or 3+ days inactive.
-- **Trade-off:** Missing data is never treated as failure. Skips are logged as normal lifestyle variance, so the tool stays supportive instead of guilt-driven.
-- **Business model:** Seat-capped plans (Starter ₹499, Growth ₹1,499, Scale ₹2,999 per month) with limits enforced in the product. Includes a marketing site, sandbox demo, WhatsApp bot engine and pitch decks.
-
-### 8. OUTRUN · [repo](https://github.com/heetsanghvvii/Claude-Code-Experiments) · [live](https://manhunt-rho.vercel.app)
-- **Problem:** Real-world tag and manhunt games are fun but run on trust, with no fair referee and real safety risks outdoors.
-- **Decision:** A server-authoritative game where the clock, teams, tag confirmation and winner live in the database, and the app only calls trusted functions. Cheating from the client is not possible.
-- **Trade-off:** Wrote the rules twice (TypeScript engine and database) and added parity tests, to get a testable engine without giving up server authority.
-- **Status:** Mobile app (Expo) and web app in a monorepo, with a shared rules engine, database migrations and tests.
-- **Safety by design:** Host-drawn arenas capped at 5 km, a daylight-scouting checklist for hosts, and short rules shown to every player.
-
-### 9. Understudy *(private, in progress)*
-- **Problem:** Senior executives know LinkedIn matters but have no time to research, write and polish posts that sound like them.
-- **Decision:** An AI-led research and ghostwriting service where **the client always decides what gets published**. A 10-agent pipeline researches signals, debates angles, drafts in the client's voice, and a blind critic scores each post.
-- **Trade-off:** The compliance gate is **code, not a model**: hard-coded blocklist and rules that block a post outright, because a model can't be trusted to police itself. The orchestrator also has hard step caps so a run stops and flags instead of looping.
-
-### 10. Forge: 100-Day Bollywood Body *(private, in progress)*
-A personal fitness companion for a 100-day transformation: workouts, meals, water, sleep, weigh-ins and measurements, with optional cloud sync and a coach view. Key product calls: **signing in never writes data**, a failed or denied cloud read is never treated as "empty", and real local entries are never overwritten without an explicit choice. Backed by 280 unit tests and 83 security-rule tests.
-
-### 11. Partha AI *(private)* · [live](https://partha-ai-prime.vercel.app)
-Landing site for a Mumbai AI services agency concept: content, research, automation and strategy with 24 to 48 hour delivery, and a Starter, Retainer and International pricing ladder.
 ## How I work
 
 1. **Fall in love with the problem.** Talk to users before writing a spec.
@@ -125,4 +108,4 @@ I prototype my own products with AI coding tools (Claude Code), so I can test an
 
 ---
 
-<sub>Open to Product Manager roles. Message me on [LinkedIn](https://www.linkedin.com/in/heet-sanghvi-366331222/).</sub>
+<sub>Want to talk product? Message me on [LinkedIn](https://www.linkedin.com/in/heet-sanghvi-366331222/).</sub>
