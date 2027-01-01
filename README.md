@@ -11,11 +11,11 @@ I own **Site Assist**, the survey and measurement app used by **1,500+ surveyors
 
 I came into product through the **Aditya Birla Group Leadership Program** (UltraTech, Hindalco, Birla Opus) after brand and growth roles at **Galderma**. **MBA, BITS School of Management.** Published author of *Leveraging AI in MBA*.
 
-On GitHub you'll find one launched product and several working prototypes I scoped and built myself, with the problem, the scope calls and the trade-offs, not just the code. Short on time? Start with the **[Mumbai Broker Map PRD](https://github.com/heetsanghvvii/mumbai-broker-map/blob/main/docs/PRD.md)**.
+On GitHub you'll find products I scoped and built myself, with the problem, the scope calls and the trade-offs, not just the code. Short on time? Try the **[Sanchay demo](https://heetsanghvvii.github.io/sanchay/)**, then read its **[PRD](https://github.com/heetsanghvvii/sanchay/blob/main/docs/PRD.md)**.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/heet-sanghvi-366331222/)
-[![Read a PRD](https://img.shields.io/badge/Read%20a%20PRD-Mumbai%20Broker%20Map-6d28d9)](https://github.com/heetsanghvvii/mumbai-broker-map/blob/main/docs/PRD.md)
-[![Live product](https://img.shields.io/badge/Try%20it-live%20product-111827)](https://mumbai-broker-map.vercel.app)
+[![Read a PRD](https://img.shields.io/badge/Read%20a%20PRD-Sanchay-6d28d9)](https://github.com/heetsanghvvii/sanchay/blob/main/docs/PRD.md)
+[![Live demo](https://img.shields.io/badge/Try%20it-live%20demo-111827)](https://heetsanghvvii.github.io/sanchay/)
 
 </td>
 </tr>
@@ -48,7 +48,7 @@ On GitHub you'll find one launched product and several working prototypes I scop
 |---|---|---|
 | **Business** | Who pays, and does one more user make or lose money? | On Mumbai Broker Map, a ₹149 unlock covers the buyer's own search but not the free users' searches, so the next test is broker-side revenue |
 | **Product** | What is the one job, and what gets cut? | CareLoop does one loop: assign, track, flag who is slipping, follow up |
-| **AI** | Does AI beat a simple rule here, and who checks it? | CareLoop's at-risk flag is a visible rule on purpose. AI's place is drafting the follow-up, which a person edits and sends |
+| **AI** | Does AI beat a simple rule here, and who checks it? | Sanchay's call list is three visible rules on purpose, so the user can disagree with it. AI's later job is drafting follow-up tasks, which a person approves |
 
 ## Product case studies
 
@@ -59,28 +59,39 @@ Each one follows the same path: **problem → insight → decision → trade-off
 - **What I'm doing:** Testing AI wall measurement against laser readings before rollout, cutting map costs with a cheaper API validated on real leads, running root-cause fixes on the top ticket categories, and shipping every release with a training kit.
 - **PM lesson:** On a field app, adoption and accuracy matter more than features.
 
-### 2. Mumbai Broker Map · [PRD](https://github.com/heetsanghvvii/mumbai-broker-map/blob/main/docs/PRD.md) · [repo](https://github.com/heetsanghvvii/mumbai-broker-map) · [live](https://mumbai-broker-map.vercel.app)
+### 2. Sanchay · [PRD](https://github.com/heetsanghvvii/sanchay/blob/main/docs/PRD.md) · [repo](https://github.com/heetsanghvvii/sanchay) · [live demo](https://heetsanghvvii.github.io/sanchay/)
+- **Problem:** A small mutual fund distributor looks after many clients alone, and often learns that one is leaving after they have decided.
+- **Insight:** Their income depends on money staying invested, so the useful screen is not a balance sheet. It is a list of who to call today.
+- **Decision:** A call list built on three visible rules, with the reason next to every name.
+- **Trade-off:** Commission is shown to the client but never counted in the fund score, even though distributors earn from it.
+- **Business model:** Assumed ₹999 a month. Keeping about 4 more clients would cover it, which is a lot, so time saved has to carry part of the price.
+- **Status:** Working prototype with made-up clients and funds. No real users yet.
+
+![Sanchay dashboard with the daily call list](https://raw.githubusercontent.com/heetsanghvvii/sanchay/main/docs/images/dashboard.png)
+
+### 3. Mumbai Broker Map · [PRD](https://github.com/heetsanghvvii/mumbai-broker-map/blob/main/docs/PRD.md) · [repo](https://github.com/heetsanghvvii/mumbai-broker-map)
 - **Problem:** Home buyers in Mumbai find brokers by word of mouth and can't tell who actually works near the building they want.
 - **Insight:** People search by *place* (a building, an area, their office), not by broker name.
 - **Decision:** Three entry points (building, area, commute) over one map of 1,500+ brokers in 52 areas, with one-tap Call, WhatsApp and a MahaRERA check.
 - **Trade-off:** Cut house listings and broker onboarding from v1 to ship fast and stay neutral.
 - **Business model:** Top 3 commute results free, full map ₹149 for 7 days, against a ~₹132 worst-case Google cost per search. Daily spend caps stop a runaway bill. Buyer unlocks alone won't carry it, so a clearly labelled featured slot for brokers is the next test.
+- **Status:** Launched as version 1, now paused.
 
-### 3. CareLoop · [PRD](https://github.com/heetsanghvvii/careloop/blob/main/docs/PRD.md) · [repo](https://github.com/heetsanghvvii/careloop) · [live demo](https://heetsanghvvii.github.io/careloop/)
+### 4. CareLoop · [PRD](https://github.com/heetsanghvvii/careloop/blob/main/docs/PRD.md) · [repo](https://github.com/heetsanghvvii/careloop) · [live demo](https://heetsanghvvii.github.io/careloop/)
 - **Problem:** Dietitians, trainers and physiotherapists hand out plans on chat apps, then can't see who is following them until the client has already dropped off.
 - **Decision:** One core loop (create program, assign daily actions, track completion, review, follow up) with an automatic at-risk flag for adherence under 60% or 3+ days inactive.
 - **Trade-off:** Missing data is never treated as failure. Skips are logged as normal lifestyle variance, so the tool stays supportive instead of guilt-driven.
 - **Business model:** Seat-capped plans (Starter ₹499, Growth ₹1,499, Scale ₹2,999 per month) with limits enforced in the product. Prices are hypotheses still to be tested.
 - **Status:** Working prototype with a sandbox demo. The WhatsApp flow is simulated, not yet connected to live WhatsApp.
 
-### 4. Looply · [PRD](https://github.com/heetsanghvvii/looply/blob/main/docs/PRD.md) · [repo](https://github.com/heetsanghvvii/looply) · [live demo](https://heetsanghvvii.github.io/looply/)
+### 5. Looply · [PRD](https://github.com/heetsanghvvii/looply/blob/main/docs/PRD.md) · [repo](https://github.com/heetsanghvvii/looply) · [live demo](https://heetsanghvvii.github.io/looply/)
 - **Problem:** Paper stamp cards get lost, and the cafe owner never learns who came back.
 - **Insight:** Most Indian phones are Android, so a web card with no app comes first and Apple Wallet is a bonus.
 - **Trade-off:** No points, tiers or payments in v1. The one number on the owner's screen that matters is who came back within 30 days.
 - **Business model:** Assumed ₹799 a month per outlet. About 5 extra visits a month would cover it, before the cost of free rewards.
 - **Status:** Working prototype with made-up businesses. No real users yet.
 
-### 5. The Anand Medical College Murder · [PRD](https://github.com/heetsanghvvii/anand-medical-college-murder-mystery/blob/main/docs/PRD.md) · [repo](https://github.com/heetsanghvvii/anand-medical-college-murder-mystery)
+### 6. The Anand Medical College Murder · [PRD](https://github.com/heetsanghvvii/anand-medical-college-murder-mystery/blob/main/docs/PRD.md) · [repo](https://github.com/heetsanghvvii/anand-medical-college-murder-mystery)
 - **Problem:** Paper murder-mystery kits break when the group size changes and are easy to spoil.
 - **Decision:** A live web game for 12 to 20 players, where optional roles only add supporting clues, unlocked round by round.
 - **Trade-off:** Each player's secrets are served only to them, at the right round. That took more build effort than a static site.
