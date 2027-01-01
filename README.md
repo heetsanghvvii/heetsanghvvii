@@ -7,11 +7,11 @@
 
 ### Digital Product Manager at Birla Opus (Aditya Birla Group)
 
-I own **Site Assist**, the survey and measurement app used by **1,500+ surveyors** for home painting services. Before this I was an **AI Product Manager at Aditya Birla Capital Digital**, where an agentic AI layer I introduced on the product landing page **lifted conversion by 22%**.
+I own **Site Assist**, the survey and measurement app used by **1,500+ surveyors** for home painting services. Earlier I was an **AI Product Manager at Aditya Birla Capital Digital**, where an agentic AI layer I introduced on the product landing page **lifted conversion by 22%**.
 
 I came into product through the **Aditya Birla Group Leadership Program** (UltraTech, Hindalco, Birla Opus) after brand and growth roles at **Galderma**. **MBA, BITS School of Management.** Published author of *Leveraging AI in MBA*.
 
-On GitHub you'll find products I take from idea to launch myself, with the problem, the scope calls and the trade-offs, not just the code. Short on time? Start with the **[Mumbai Broker Map PRD](https://github.com/heetsanghvvii/mumbai-broker-map/blob/main/docs/PRD.md)**.
+On GitHub you'll find one launched product and several working prototypes I scoped and built myself, with the problem, the scope calls and the trade-offs, not just the code. Short on time? Start with the **[Mumbai Broker Map PRD](https://github.com/heetsanghvvii/mumbai-broker-map/blob/main/docs/PRD.md)**.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/heet-sanghvi-366331222/)
 [![Read a PRD](https://img.shields.io/badge/Read%20a%20PRD-Mumbai%20Broker%20Map-6d28d9)](https://github.com/heetsanghvvii/mumbai-broker-map/blob/main/docs/PRD.md)
@@ -31,16 +31,16 @@ On GitHub you'll find products I take from idea to launch myself, with the probl
 
 | PM skill | Where I did it | Result |
 |---|---|---|
-| **AI products** | Built 5 agentic AI bots as an intelligence layer for early-funnel decisions at Aditya Birla Capital Digital | **+22%** conversion on the landing page |
-| **Platform thinking** | Wrote the SOP to roll the AI layer out across 26 products | One playbook for mid-funnel decisions across the portfolio |
+| **AI products** | Built 5 agentic AI bots as an intelligence layer at Aditya Birla Capital Digital | **+22%** conversion on the landing page |
+| **Platform thinking** | Wrote the SOP to roll the AI layer out across 26 products | One playbook across the portfolio |
 | **Experiments & validation** | Piloted an AI camera tool that measures walls: 13 runs across 7 surfaces, checked against a laser meter | A go / no-go based on accuracy data, not a demo |
-| **Build vs buy, unit cost** | Evaluated a mapping API 3x to 40x cheaper than Google Maps on 100 pin-drop leads | **97%** pincode accuracy confirmed before switching |
-| **Support & reliability** | Leading a root-cause program across 5 issue categories raised by 1,500+ surveyors | Fewer app support tickets (in progress) |
+| **Build vs buy, unit cost** | Evaluated a mapping API 3x to 40x cheaper than Google Maps on 100 pin-drop leads | **97%** pincode accuracy on those leads |
+| **Support & reliability** | Leading a root-cause program across 5 issue categories raised by 1,500+ surveyors | In progress |
 | **Release & adoption** | Built a 4-part training kit for every release: WhatsApp brief, one-pagers, user guide | Every release ships with adoption material for the field |
 | **Internal product & adoption** | Rolled out an internal CRM at UltraTech; moved retailers onto SAP direct billing | **1,000+** retailers onboarded, **60%** of revenue |
 | **User discovery** | Interviewed 8+ dermatologists, 30+ store owners and 20+ consumers for Cetaphil | Fed into Cetaphil's go-to-market plan |
-| **Growth & metrics** | Revamped key features of Cetaphil India's website; set "Average Views" as a north-star metric for Vaseline (HUL) | **+28%** digital footfall |
-| **0 → 1** | Founded Re.flecx (fashion) and co-founded Feed-A-Cow (NGO) | 40% gross margin; **₹35 lakh+** raised, 170+ volunteers |
+| **Growth & metrics** | Revamped key features of Cetaphil India's website | **+28%** digital footfall |
+| **0 → 1** | Founded Re.flecx (fashion) and co-founded Feed-A-Cow (NGO) | Re.flecx: ₹1.15 lakh+ revenue at 40% gross margin. Feed-A-Cow: **₹35 lakh+** raised, 170+ volunteers |
 
 ## How I judge a product
 
@@ -89,7 +89,7 @@ Each one follows the same path: **problem → insight → decision → trade-off
 
 | Product | What it is | The key product call |
 |---|---|---|
-| **OUTRUN** · [live](https://manhunt-rho.vercel.app) | Real-world tag and manhunt game for mobile and web | The server is the referee: clock, tags and winner can't be faked from a phone |
+| **OUTRUN** *(private code)* | Real-world tag and manhunt game for mobile and web | The server is the referee: clock, tags and winner can't be faked from a phone |
 | **One More Round** *(private code)* | Marketplace where hosts publish game nights and strangers request a seat | Host approves every guest, and contact details unlock only after that |
 | **Sahayak** *(private code)* | WhatsApp-first AI assistant for everyday admin in India | The agent asks before it pays, books or messages anyone |
 | **Understudy** *(private code)* | AI-led LinkedIn ghostwriting for senior executives | The client always decides what gets published; compliance rules are code, not a model |
@@ -98,20 +98,20 @@ Each one follows the same path: **problem → insight → decision → trade-off
 
 ## How I work
 
-1. **Fall in love with the problem.** Talk to users before writing a spec.
+1. **Start with the problem.** Write down what I believe about users, and mark what is still untested.
 2. **Write it down.** One-page PRD: problem, user, success metric, what's out of scope.
 3. **Cut scope hard.** Ship the smallest version that tests the riskiest assumption.
 4. **Price and guardrail early.** Know the unit cost and the failure mode before launch.
 5. **Measure, then decide.** Pilot, read the number, scale or kill.
 
-I prototype my own products with AI coding tools (Claude Code), so I can test an idea with real users in days, and I speak the same language as engineers when we build.
+I prototype my own products with AI coding tools (Claude Code), so I can turn an idea into something people can try in days, and I speak the same language as engineers when we build.
 
 ## Experience
 
 | Role | Company | When |
 |---|---|---|
 | **Digital Product Manager**, Site Assist | Birla Opus · Aditya Birla Group | 2026 to now |
-| Leadership Associate (ABGLP): AI Product Manager · Sales Strategy · Consultant | Aditya Birla Capital Digital · Birla Opus · UltraTech | Jun 2025 to 2026 |
+| Leadership Associate (ABGLP): Product Manager rotations in sales analytics, AI and retailer onboarding | Birla Opus · Aditya Birla Capital Digital · UltraTech | Jun 2025 to 2026 |
 | Summer Intern (PPO), Strategy & Marketing | Hindalco · Aditya Birla Group | Apr to May 2024 |
 | Graduate Trainee, Brand & E-commerce | Galderma India · Cetaphil, Biluma | 2022 to 2023 |
 | Intern, Tax Onboarding | EY | Mar to May 2022 |
