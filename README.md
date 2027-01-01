@@ -64,7 +64,7 @@ Each one follows the same path: **problem → insight → decision → trade-off
 - **Insight:** People search by *place* (a building, an area, their office), not by broker name.
 - **Decision:** Three entry points (building, area, commute) over one map of 1,500+ brokers in 52 areas, with one-tap Call, WhatsApp and a MahaRERA check.
 - **Trade-off:** Cut house listings and broker onboarding from v1 to ship fast and stay neutral.
-- **Business model:** Top 3 commute results free, full map ₹149 for 7 days, against a ~₹132 worst-case Google cost per search. Hard spend caps stop a runaway bill. Buyer unlocks alone won't carry it, so a clearly labelled featured slot for brokers is the next test.
+- **Business model:** Top 3 commute results free, full map ₹149 for 7 days, against a ~₹132 worst-case Google cost per search. Daily spend caps stop a runaway bill. Buyer unlocks alone won't carry it, so a clearly labelled featured slot for brokers is the next test.
 
 ### 3. CareLoop · [repo](https://github.com/heetsanghvvii/careloop) · [live demo](https://heetsanghvvii.github.io/careloop/)
 - **Problem:** Dietitians, trainers and physiotherapists hand out plans on chat apps, then can't see who is following them until the client has already dropped off.
@@ -75,8 +75,8 @@ Each one follows the same path: **problem → insight → decision → trade-off
 
 ### 4. The Anand Medical College Murder · [PRD](https://github.com/heetsanghvvii/anand-medical-college-murder-mystery/blob/main/docs/PRD.md) · [repo](https://github.com/heetsanghvvii/anand-medical-college-murder-mystery)
 - **Problem:** Paper murder-mystery kits break when the group size changes and are easy to spoil.
-- **Decision:** A live web game that scales from 10 to 20 players without breaking the solution, with clues unlocked round by round.
-- **Trade-off:** Kept the secrets (who did it, the codes) on the server only, which added build effort but makes cheating impossible.
+- **Decision:** A live web game for 12 to 20 players, where optional roles only add supporting clues, unlocked round by round.
+- **Trade-off:** Each player's secrets are served only to them, at the right round. That took more build effort than a static site.
 
 ### More products
 
